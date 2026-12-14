@@ -17,6 +17,9 @@ on:
     types: [created]
   push:
 
+permissions:
+  contents: read
+
 jobs:
   request:
     if: >

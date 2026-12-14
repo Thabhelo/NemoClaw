@@ -55,3 +55,17 @@ secrets.yaml
 service-account*.json
 token.json
 .e2e/
+
+# Local secrets and developer-specific agent settings
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.claude/settings.local.json
+.codex/auth.json
+.codex/config.toml
+.cursor/mcp.json
+.cursor/settings.local.json
+.mcp.json
